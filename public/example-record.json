@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0",
+  "classification": "DEMO · SIMULATED DATA",
+  "caseId": "GL-001",
+  "organization": "Northline Form Works",
+  "gauge": {
+    "registerId": "G-204",
+    "serial": "MX-18427",
+    "certificateLabel": "Micrometer 204",
+    "registerAlias": "Cell 4 Mic",
+    "nominalCheckMm": 35.000,
+    "asFoundIndicationMm": 35.018,
+    "statedPlusMinusLimitMm": 0.005
+  },
+  "investigationWindow": {
+    "from": "2026-10-12T08:00:00Z",
+    "through": "2026-10-26T09:30:00Z",
+    "basisRefs": ["VER-1012", "CAL-0918", "RULE-35MM"],
+    "reviewBandMm": { "min": 34.5, "max": 35.5 },
+    "failureOnset": "unknown"
+  },
+  "subject": {
+    "type": "released_lot",
+    "id": "LT-433C",
+    "workOrderId": "WO-6843",
+    "inspectionId": "INS-433C",
+    "inspectionAt": "2026-10-23T14:10:00Z",
+    "recordedMeasurementMm": 35.007,
+    "recordedInstrumentId": null,
+    "originalReleaseStatus": "released",
+    "releasedAt": "2026-10-24T11:40:00Z"
+  },
+  "sources": [
+    { "ref": "CAL-0918", "version": "v1, p. 2", "date": "2026-10-26", "excerpt": "Micrometer 204, MX-18427. Nominal 35.000 mm. As found 35.018 mm. Limit ±0.005 mm." },
+    { "ref": "REG-0204", "version": "rev 7", "date": "2026-10-08", "excerpt": "G-204 · Cell 4 Mic · serial MX-18427." },
+    { "ref": "VER-1012", "version": "v1", "date": "2026-10-12", "excerpt": "G-204 reliable verification recorded at 08:00 UTC." },
+    { "ref": "RULE-35MM", "version": "rev 2", "date": "2026-09-28", "excerpt": "Fictional review band for this investigation is 34.500–35.500 mm." },
+    { "ref": "INS-433C", "version": "v3", "date": "2026-10-23", "excerpt": "Measured 35.007 mm at 14:10 UTC. Instrument field blank." },
+    { "ref": "WO-6843", "version": "v1", "date": "2026-10-23", "excerpt": "LT-433C processed at Cell 4." },
+    { "ref": "REL-433C", "version": "v1", "date": "2026-10-24", "excerpt": "Released at 11:40 UTC." }
+  ],
+  "gaugeIdentitySuggestion": {
+    "proposedMatch": "Micrometer 204 and Cell 4 Mic refer to G-204",
+    "sourceRefs": ["CAL-0918", "REG-0204"],
+    "rationale": "Both records contain serial MX-18427.",
+    "reviewStatus": "confirmed_in_demo"
+  },
+  "proposedFinding": {
+    "status": "unknown",
+    "rationale": "The inspection is inside the review window and band. Its instrument field is blank.",
+    "sourceRefs": ["INS-433C", "WO-6843", "VER-1012", "CAL-0918", "RULE-35MM"]
+  },
+  "alternatives": ["G-204 was used", "Another gauge was used"],
+  "unresolvedGap": {
+    "field": "instrument used",
+    "requestedSource": "Cell 4 shift issue log",
+    "sourceStatus": "missing",
+    "nextActorRole": "Cell lead"
+  },
+  "assignedReviewer": { "name": "Priya Vale", "role": "Quality engineer" },
+  "reviewDecision": {
+    "choice": "keep_in_review",
+    "status": "open_awaiting_evidence",
+    "decidedAt": "2026-10-27T15:04:00Z",
+    "rationale": "The lot was released, and the inspection still has a blank instrument field. Keep the impact review open pending gauge confirmation.",
+    "nextAction": "Ask the cell lead to confirm the instrument used from the shift issue log.",
+    "sourceRefs": ["INS-433C", "REL-433C", "WO-6843"]
+  },
+  "decisionHistory": [
+    { "at": "2026-10-27T15:02:00Z", "reviewer": "Priya Vale", "action": "confirmed_gauge_identity", "sourceRefs": ["CAL-0918", "REG-0204"] },
+    { "at": "2026-10-27T15:04:00Z", "reviewer": "Priya Vale", "action": "kept_lot_in_review", "sourceRefs": ["INS-433C", "REL-433C", "WO-6843"] }
+  ],
+  "export": {
+    "status": "exported_example",
+    "at": "2026-10-27T15:08:00Z",
+    "format": "json"
+  },
+  "decisionAuthority": "The quality team owns holds, release, disposition and customer notification."
+}
