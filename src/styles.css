@@ -404,3 +404,9 @@ textarea{resize:vertical}
  .trace-node .status{font-size:.66rem}
  .footer-bottom{font-size:.74rem}
 }
+
+.funding-strip{background:#162a46;color:#fff;text-align:center;padding:.65rem 5%;font-size:.86rem}
+.funding-strip a{color:inherit;text-underline-offset:.2em}
+.funding-article{max-width:48rem}
+.funding-article p{margin:1.25rem 0;line-height:1.65}
+.company-address{font-style:normal;margin:1.5rem 0;line-height:1.6;white-space:pre-line}

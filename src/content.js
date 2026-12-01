@@ -6,35 +6,35 @@ export const products = [
 ];
 
 export const environments = [
-  {slug:'manufacturing-quality',name:'Manufacturing quality',icon:'Factory',image:'module-impact',headline:'Trace a failed gauge to released lots.',summary:'Link each work order, inspection and release to its recorded instrument. See what the records support before the quality team makes a decision.',steps:[['Start with a released lot','Locate the dated release record and relevant inspection.'],['Check recorded use','Compare gauge issue records, work orders and measured values.'],['Keep the history','Leave incomplete histories open and record the next source to collect.']],artifact:['Released lot LT-433C','Release','Oct 24, 2026','Recorded tool ID','Missing','Review owner','Quality engineering']},
+  {slug:'manufacturing-quality',name:'Manufacturing quality',icon:'Factory',image:'module-impact',headline:'Trace a failed gauge to released lots.',summary:'Link each work order, inspection and release to its recorded instrument. See what the records support before the quality team makes a decision.',steps:[['Start with a released lot','Locate the dated release record and relevant inspection.'],['Check recorded use','Compare gauge issue records, work orders and measured values.'],['Keep the history','Leave incomplete histories open and record the next source to collect.']],artifact:['Released lot LT-433C','Release','24. 10. 2026','Recorded tool ID','Missing','Review owner','Quality engineering']},
   {slug:'testing-labs',name:'Testing laboratories',icon:'Flask',image:'weave-crossing',headline:'See which test reports need a second look.',summary:'Follow instrument use across test runs and issued reports. Record uncertainty and leave the technical decision with your lab.',steps:[['Start with the instrument','Review the calibration result and last reliable check.'],['Trace the report version','Match recorded instrument use with the affected run and issued report.'],['Request the missing record','Ask the lab data owner for the signed use sheet.']],artifact:['Issued report RPT-217','Run','RUN-217 v2','Instrument ID','Missing','Status','Unknown · Open']},
   {slug:'calibration-partners',name:'Calibration partners',icon:'Handshake',image:'module-intake',headline:'Hand off the failed check with its evidence.',summary:'Give the customer’s quality team the original as-found reading, instrument identity and dates it needs to begin a scoped review.',steps:[['Prepare the certificate','Keep the source reading, units and limit in the handoff.'],['Confirm the instrument','Compare source identities with the customer’s gauge register.'],['Give ownership to quality','Agree on access and let the customer’s authorized team review its own lots.']],artifact:['Calibration handoff','Primary source','As-found certificate','Link to customer data','Instrument serial','Decision owner','Customer quality team']}
 ];
 
 export const sourceBank = {
-  'CAL-0918': {type:'Calibration certificate',version:'Page 2 · v1',date:'Oct 26, 2026 · 09:30 UTC',lines:[['Instrument label','Micrometer 204'],['Manufacturer serial','MX-18427'],['Nominal point','35.000 mm'],['As-found indication','35.018 mm'],['Stated limit','±0.005 mm']]},
-  'REG-0204': {type:'Gauge register',version:'Revision 7',date:'Oct 8, 2026',lines:[['Register ID','G-204'],['Gauge alias','Cell 4 Mic'],['Manufacturer serial','MX-18427'],['Range','25–50 mm']]},
-  'VER-1012': {type:'Last reliable check',version:'v1',date:'Oct 12, 2026 · 08:00 UTC',lines:[['Register ID','G-204'],['Result','Passed'],['Use','Initial review window boundary']]},
+  'CAL-0918': {type:'Calibration certificate',version:'Page 2 · v1',date:'26. 10. 2026 · 09:30 UTC',lines:[['Instrument label','Micrometer 204'],['Manufacturer serial','MX-18427'],['Nominal point','35.000 mm'],['As-found indication','35.018 mm'],['Stated limit','±0.005 mm']]},
+  'REG-0204': {type:'Gauge register',version:'Revision 7',date:'8. 10. 2026',lines:[['Register ID','G-204'],['Gauge alias','Cell 4 Mic'],['Manufacturer serial','MX-18427'],['Range','25–50 mm']]},
+  'VER-1012': {type:'Last reliable check',version:'v1',date:'12. 10. 2026 · 08:00 UTC',lines:[['Register ID','G-204'],['Result','Passed'],['Use','Initial review window boundary']]},
   'RULE-35MM': {type:'Site review rule',version:'Revision 2',date:'Sep 28, 2026',lines:[['Review band','34.500–35.500 mm'],['Purpose','Scope this synthetic investigation'],['Product tolerance','Separate from the review band']]},
-  'INS-431A': {type:'Inspection record',version:'v2',date:'Oct 19, 2026 · 10:14 UTC',lines:[['Work order','WO-6841'],['Recorded gauge','G-204'],['Measured value','35.012 mm']]},
-  'USE-431A': {type:'Gauge issue log',version:'v1',date:'Oct 19, 2026',lines:[['Work order','WO-6841'],['Recorded gauge','G-204'],['Usage','Corroborated']]},
-  'INS-432B': {type:'Inspection record',version:'v1',date:'Oct 21, 2026 · 13:02 UTC',lines:[['Work order','WO-6842'],['Recorded gauge','G-219'],['Measured value','35.021 mm']]},
-  'USE-432B': {type:'Gauge issue log',version:'v1',date:'Oct 21, 2026',lines:[['Work order','WO-6842'],['Recorded gauge','G-219'],['Usage','Corroborated']]},
-  'INS-433C': {type:'Inspection record',version:'v3',date:'Oct 23, 2026 · 14:10 UTC',lines:[['Work order','WO-6843'],['Recorded instrument ID','Blank in source'],['Measured value','35.007 mm']]},
-  'REL-433C': {type:'Lot release record',version:'v1',date:'Oct 24, 2026 · 11:40 UTC',lines:[['Lot','LT-433C'],['Release status','Released'],['Recorded instrument ID','Not recorded in this source']]},
+  'INS-431A': {type:'Inspection record',version:'v2',date:'19. 10. 2026 · 10:14 UTC',lines:[['Work order','WO-6841'],['Recorded gauge','G-204'],['Measured value','35.012 mm']]},
+  'USE-431A': {type:'Gauge issue log',version:'v1',date:'19. 10. 2026',lines:[['Work order','WO-6841'],['Recorded gauge','G-204'],['Usage','Corroborated']]},
+  'INS-432B': {type:'Inspection record',version:'v1',date:'21. 10. 2026 · 13:02 UTC',lines:[['Work order','WO-6842'],['Recorded gauge','G-219'],['Measured value','35.021 mm']]},
+  'USE-432B': {type:'Gauge issue log',version:'v1',date:'21. 10. 2026',lines:[['Work order','WO-6842'],['Recorded gauge','G-219'],['Usage','Corroborated']]},
+  'INS-433C': {type:'Inspection record',version:'v3',date:'23. 10. 2026 · 14:10 UTC',lines:[['Work order','WO-6843'],['Recorded instrument ID','Blank in source'],['Measured value','35.007 mm']]},
+  'REL-433C': {type:'Lot release record',version:'v1',date:'24. 10. 2026 · 11:40 UTC',lines:[['Lot','LT-433C'],['Release status','Released'],['Recorded instrument ID','Not recorded in this source']]},
   'Shift issue log': {type:'Requested evidence',lines:[['Status','Missing'],['Next owner','Cell lead'],['Purpose','Confirm which instrument was used']]},
-  'CAL-1031': {type:'Calibration certificate',version:'v1',date:'Nov 4, 2026',lines:[['Register ID','G-311'],['Instrument','Bore gauge'],['As-found result','Failed']]},
-  'RUN-217': {type:'Test run record',version:'v2',date:'Nov 1, 2026',lines:[['Run ID','RUN-217'],['Instrument ID','Blank in source'],['Reference check','VER-1027 v1']]},
-  'RPT-217': {type:'Issued report',version:'v1',date:'Nov 2, 2026',lines:[['Report ID','RPT-217'],['Status','Issued'],['Run','RUN-217']]},
+  'CAL-1031': {type:'Calibration certificate',version:'v1',date:'4. 11. 2026',lines:[['Register ID','G-311'],['Instrument','Bore gauge'],['As-found result','Failed']]},
+  'RUN-217': {type:'Test run record',version:'v2',date:'1. 11. 2026',lines:[['Run ID','RUN-217'],['Instrument ID','Blank in source'],['Reference check','VER-1027 v1']]},
+  'RPT-217': {type:'Issued report',version:'v1',date:'2. 11. 2026',lines:[['Report ID','RPT-217'],['Status','Issued'],['Run','RUN-217']]},
   'Signed use sheet': {type:'Requested evidence',lines:[['Status','Missing'],['Next owner','Lab data owner'],['Purpose','Confirm instrument use on RUN-217']]}
 };
 export const cases = [
-  {id:'GL-001',org:'Northline Form Works',reviewer:'Priya Vale',instrument:'G-204',name:'Failed micrometer verification',window:'Oct 12–26, 2026',reading:'+0.018 mm',limit:'±0.005 mm',lots:[
+  {id:'GL-001',org:'Northline Form Works',reviewer:'Priya Vale',instrument:'G-204',name:'Failed micrometer verification',window:'12.–26. 10. 2026',reading:'+0.018 mm',limit:'±0.005 mm',lots:[
     {id:'LT-431A',state:'Potentially affected',key:'review',release:'No release shown',usage:'G-204 recorded',action:'Include in scope',detail:'The inspection recorded G-204. The measured value and timestamp fall inside the review scope.',refs:['INS-431A','USE-431A','CAL-0918','VER-1012','RULE-35MM'],follow:'Continue quality review.',options:['Compare recorded measurements','Review lot with quality lead']},
     {id:'LT-432B',state:'Evidence supports exclusion',key:'clear',release:'No release shown',usage:'G-219 recorded',action:'Exclude from scope',detail:'The inspection and usage log show G-219, a different instrument. The two sources support excluding this lot from the G-204 review.',refs:['INS-432B','USE-432B','CAL-0918'],follow:'Cite INS-432B and USE-432B in the scope record.',options:['Cite corroborated G-219 usage']},
-    {id:'LT-433C',state:'Unknown',key:'open',release:'Released',usage:'Unknown',action:'Keep in review',detail:'This lot was released on Oct 24. The inspection has a blank instrument ID, so the record leaves open which gauge was used.',refs:['INS-433C','REL-433C','Shift issue log','CAL-0918','REG-0204','VER-1012','RULE-35MM'],follow:'Ask the cell lead to recover the shift issue log.',options:['Request the shift issue log','Ask the cell lead to confirm the instrument']}
+    {id:'LT-433C',state:'Unknown',key:'open',release:'Released',usage:'Unknown',action:'Keep in review',detail:'This lot was released on 24. 10.. The inspection has a blank instrument ID, so the record leaves open which gauge was used.',refs:['INS-433C','REL-433C','Shift issue log','CAL-0918','REG-0204','VER-1012','RULE-35MM'],follow:'Ask the cell lead to recover the shift issue log.',options:['Request the shift issue log','Ask the cell lead to confirm the instrument']}
   ]},
-  {id:'GL-002',org:'Arden Test Laboratory',reviewer:'Mika Chen',instrument:'G-311',name:'Bore gauge verification failure',window:'Oct 27–Nov 4, 2026',lots:[
+  {id:'GL-002',org:'Arden Test Laboratory',reviewer:'Mika Chen',instrument:'G-311',name:'Bore gauge verification failure',window:'27. 10.–4. 11. 2026',lots:[
     {id:'RPT-217',state:'Unknown',key:'open',release:'Issued',usage:'Unknown',action:'Request missing evidence',detail:'The issued test report is linked to RUN-217. The run record lacks an instrument ID and the signed use sheet is missing.',refs:['RUN-217','RPT-217','Signed use sheet','CAL-1031'],follow:'Ask the lab data owner for the signed use sheet.',options:['Request the signed use sheet']}
   ]}
 ];
@@ -43,7 +43,7 @@ export const faqs = [
   ['Who decides whether to hold or release a lot?','Your authorized quality team owns holds, release, disposition and any customer notification.'],
   ['What records can we bring to a pilot?','Start with authorized calibration certificates, gauge-usage records, inspection and work-order histories, and release records. Agree on access and transfer before sharing files.'],
   ['How will we evaluate suggested links?','Reviewers compare the two workflows against the same adjudicated cases. Unknowns are scored separately and thresholds are agreed in advance.'],
-  ['What does the pilot cost?','A paid Calibration Impact replay is quoted after discovery. The annual site add-on figure is a US$48,000 pricing hypothesis.']
+  ['What does the pilot cost?','A paid Calibration Impact replay is quoted after discovery. The annual site add-on figure is a 1 071 840 CZK pricing hypothesis.']
 ];
 export const scoreMeasures = [
   ['Affected lots missed','Adjudicated affected lots omitted from the potential-impact scope.'],

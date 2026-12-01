@@ -17,14 +17,14 @@ export function ProductCards() {
 }
 
 const reviewEvents = [
-  {date:'Oct 12',title:'Last reliable check',detail:'G-204 passed verification',type:'passed'},
-  {date:'Oct 24',title:'Lot released',detail:'LT-433C entered the release log',type:'released'},
-  {date:'Oct 26',title:'Gauge failed verification',detail:'+0.018 mm against ±0.005 mm',type:'failed'}
+  {date:'12. 10.',title:'Last reliable check',detail:'G-204 passed verification',type:'passed'},
+  {date:'24. 10.',title:'Lot released',detail:'LT-433C entered the release log',type:'released'},
+  {date:'26. 10.',title:'Gauge failed verification',detail:'+0.018 mm against ±0.005 mm',type:'failed'}
 ];
 
 function ReviewWindow() {
   return <figure className="review-window" data-animated-visual>
-    <figcaption><span>Initial review window</span><span>Selected events · Oct 12–26, 2026</span></figcaption>
+    <figcaption><span>Initial review window</span><span>Selected events · 12.–26. 10. 2026</span></figcaption>
     <div className="review-window-rule" aria-hidden="true"><span data-visual-line/></div>
     <ol>{reviewEvents.map(event=><li key={event.date} className={'review-event review-event--'+event.type} data-visual-step>
       <span className="review-event-point" aria-hidden="true"/>
@@ -62,7 +62,7 @@ function InspectionExcerpt() {
       <div data-visual-step><dt>Measured value</dt><dd>{fields['Measured value']}</dd></div>
       <div className="inspection-blank" data-visual-step><dt>Recorded instrument ID</dt><dd><span aria-hidden="true">—</span><span>Blank in source</span></dd></div>
     </dl>
-    <div className="inspection-excerpt-foot" data-visual-step><p>Lot <strong>LT-433C</strong> was released on Oct 24. Gauge usage remains unknown.</p><Link className="inline-link" to="/demo?case=GL-001&lot=LT-433C">Inspect the case</Link></div>
+    <div className="inspection-excerpt-foot" data-visual-step><p>Lot <strong>LT-433C</strong> was released on 24. 10.. Gauge usage remains unknown.</p><Link className="inline-link" to="/demo?case=GL-001&lot=LT-433C">Inspect the case</Link></div>
   </figure>;
 }
 
@@ -77,7 +77,7 @@ export function TraceMap({ sticky = false }) {
     <div className="trace-top"><div><p className="eyebrow">Investigation map</p><h3>A failed check puts prior measurements in question.</h3></div><Link className="inline-link" to="/demo">Skip to the demo</Link></div>
     <div className="trace-progress" aria-hidden="true"><span/></div>
     <ol className="trace-grid">{stages.map((item,index)=><li className="trace-node" data-step={index} key={item.id} data-animated-visual><span className="trace-icon"><Icon name={item.icon}/></span><span className="trace-label">{item.label}</span><strong>{item.id}</strong><Status tone={item.kind}>{item.detail}</Status><TraceCardVisual index={index}/></li>)}</ol>
-    <div className="trace-foot"><span><Icon name="Clock" size={19}/> Initial review window</span><strong>Oct 12–26, 2026</strong><span>Case GL-001</span></div>
+    <div className="trace-foot"><span><Icon name="Clock" size={19}/> Initial review window</span><strong>12.–26. 10. 2026</strong><span>Case GL-001</span></div>
   </div>;
 }
 

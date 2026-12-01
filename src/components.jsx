@@ -121,6 +121,7 @@ export function Footer({ motion, onMotion }) {
     <div className="shell">
       <div className="footer-heading"><div><Brand/><p>Trace measurement evidence.<br/>Keep decisions traceable.</p></div><Button to="/demo" kind="light">Explore the demo</Button></div>
       <div className="footer-links">{groups.map(([name,links])=><div key={name}><h2>{name}</h2>{links.map(([route,title])=><Link to={route} key={route}>{title}</Link>)}</div>)}</div>
+      <address className="company-address">U Trati 445/2a<br/>100 00  Praha<br/>CZECHIA<br/><span>hello@gaugelineage.com</span></address>
       <div className="footer-bottom"><span>© 2026 GaugeLineage · Concept preview</span><button type="button" aria-pressed={!motion} onClick={onMotion}>{motion ? 'Reduce motion' : 'Motion reduced'}</button></div>
     </div>
   </footer>;
