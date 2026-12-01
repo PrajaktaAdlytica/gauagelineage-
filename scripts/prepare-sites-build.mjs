@@ -19,3 +19,10 @@ copyFileSync(worker, path.join(dist, "server", "index.js"));
 copyFileSync(hosting, path.join(dist, ".openai", "hosting.json"));
 
 console.log("Prepared Sites build: dist/server/index.js and dist/.openai/hosting.json");
+
+// Static hosting resolves each direct route to its own entry document.
+for (const route of Object.keys((await import("../src/routes.js")).titles)) {
+  const directory = path.join(dist, "client", route);
+  mkdirSync(directory, { recursive: true });
+  copyFileSync(index, path.join(directory, "index.html"));
+}
