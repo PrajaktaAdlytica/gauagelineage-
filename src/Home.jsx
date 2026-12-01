@@ -62,7 +62,7 @@ function InspectionExcerpt() {
       <div data-visual-step><dt>Measured value</dt><dd>{fields['Measured value']}</dd></div>
       <div className="inspection-blank" data-visual-step><dt>Recorded instrument ID</dt><dd><span aria-hidden="true">—</span><span>Blank in source</span></dd></div>
     </dl>
-    <div className="inspection-excerpt-foot" data-visual-step><p>Lot <strong>LT-433C</strong> was released on 24. 10.. Gauge usage remains unknown.</p><Link className="inline-link" to="/demo?case=GL-001&lot=LT-433C">Inspect the case</Link></div>
+    <div className="inspection-excerpt-foot" data-visual-step><p>Lot <strong>LT-433C</strong> was released on 24. 10. Gauge usage remains unknown.</p><Link className="inline-link" to="/demo?case=GL-001&lot=LT-433C">Inspect the case</Link></div>
   </figure>;
 }
 
