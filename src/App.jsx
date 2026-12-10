@@ -1,3 +1,4 @@
+import { HomeTeam, TeamPage } from './Team';
 import { useEffect, useState } from 'react';
 import { BrowserRouter, Link, Route, Routes, useLocation } from 'react-router-dom';
 import { Footer, Header } from './components';
@@ -55,7 +56,8 @@ function Site() {
           <p>The GaugeLineage preview brings those records together. Reviewers can inspect the evidence behind a suggested match, flag a missing tool ID and document their next action. The quality team makes the disposition decision.</p>
           <Link to="/demo">Explore the simulated investigation →</Link>
         </article>}/>
-        <Route path="/" element={<Home motion={motion}/>}/>
+        <Route path="/" element={<><Home motion={motion}/><HomeTeam/></>}/>
+        <Route path="/team" element={<TeamPage/>}/>
         <Route path="/platform" element={<Platform/>}/>
         {products.map(item=><Route key={item.slug} path={'/products/' + item.slug} element={<ProductPage item={item}/>}/>)}
         <Route path="/use-cases" element={<UseCases/>}/>

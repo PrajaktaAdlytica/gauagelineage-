@@ -114,7 +114,7 @@ export function Footer({ motion, onMotion }) {
     ['Products',[['/platform','Platform'],...productLinks]],
     ['Use cases',useLinks],
     ['Resources',[['/demo','Public demo'],...resourceLinks]],
-    ['Company',[['/about','About'],['/contact','Contact'],['/pilot','Request a paid pilot'],['/pricing','Pilot & pricing'],['/feedback','Preview feedback']]],
+    ['Company',[['/about','About'],['/team/','Team'],['/contact','Contact'],['/pilot','Request a paid pilot'],['/pricing','Pilot & pricing'],['/feedback','Preview feedback']]],
     ['Workspace',[['/sign-in','Sign in'],['/privacy','Privacy'],['/terms','Terms']]]
   ];
   return <footer className="site-footer">

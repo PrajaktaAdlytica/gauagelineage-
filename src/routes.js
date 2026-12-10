@@ -2,6 +2,7 @@ import { environments, products } from './content.js';
 
 export const pressPath = '/news/redqueen-funding';
 export const titles = {
+  '/team': 'Team',
   [pressPath]: 'RedQueen Fund investment',
   '/platform':'Platform','/use-cases':'Use cases','/demo':'Public demo','/pricing':'Pilot & pricing',
   '/pilot':'Request a paid pilot','/about':'About','/trust':'Trust','/contact':'Contact',
