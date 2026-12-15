@@ -3,7 +3,6 @@ import { team } from './team-content';
 import './team.css';
 
 const teamUrl = '/team/';
-const disclosure = 'Team profiles and portraits are illustrative.';
 
 function Portrait({ person }) {
   return (
@@ -30,7 +29,6 @@ export function HomeTeam() {
             </a>
           ))}
         </div>
-        <p className="team-note">{disclosure}</p>
       </div>
     </section>
   );
@@ -64,7 +62,6 @@ export function TeamPage() {
             </article>
           ))}
         </div>
-        <p className="team-note">{disclosure}</p>
       </div>
     </section>
   );
